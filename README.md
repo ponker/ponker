@@ -47,9 +47,9 @@
 ```
 
 - 🔮 currently building: **victoria**
-- 💾 learning: `YOUR_LANGUAGE`
-- 📼 obsessed with: `YOUR_HYPERFIXATION`
-- 📧 reach me: `YOUR_EMAIL`
+- 💾 learning: rust
+- 📼 obsessed with: slopcoding
+- 📧 reach me: terrorist@scars.wtf
 
 ---
 
@@ -77,11 +77,9 @@
 
 ### ▸ sKiLLs.exe
 
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/ASM-6E4C13?style=for-the-badge" />
-<img src="https://img.shields.io/badge/WIN32-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" />
 
 ---
 
@@ -89,8 +87,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ponker&show_icons=true&theme=radical&border_color=ff69b4" width="420" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ponker&layout=compact&theme=radical&border_color=ff69b4" width="340" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ponker&theme=radical" width="480" />
+<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ponker&theme=radical" width="380" />
+<img src="https://streak-stats.demolab.com?user=ponker&theme=radical&border=ff69b4" width="420" />
 
 </div>
 
@@ -147,8 +147,5 @@ sTaY tUnEd . . . mOrE cOmInG sOoN
 ```
 
 `© 2026 PONKER — hosted on the world wide web`
-
-<img src="https://img.shields.io/badge/NETSCAPE_NOW!-000000?style=for-the-badge&logo=netscape&logoColor=white" />
-<img src="https://img.shields.io/badge/GET_WINAMP-FFB800?style=for-the-badge" />
 
 </div>
