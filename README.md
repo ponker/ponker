@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/BEST_VIEWED_IN-800x600-00d9ff?style=for-the-badge" />
 <img src="https://img.shields.io/badge/MADE_WITH-NOTEPAD_+_DREAMS-c0c0c0?style=for-the-badge" />
 
-</div>
+<div align="center">
 
 ```
 ██████╗  ██████╗ ███╗   ██╗██╗  ██╗███████╗██████╗ 
