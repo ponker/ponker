@@ -40,8 +40,8 @@
 │  nAmE ...... PONKER                          │
 │  hAnDlE .... @ponker                         │
 │  lOcAtIoN .. THE INFORMATION SUPERHIGHWAY    │
-│  oS ........ WIN98 SE / RED HAT 7.1          │
-│  bRoWsEr ... NETSCAPE 4.7                    │
+│  oS ........ WIN11 PRO / CACHYOS             │
+│  bRoWsEr ... BRAVE (cuz privacy duh)         │
 │  mUsIc ..... WINAMP (it really whips...)     │
 └──────────────────────────────────────────────┘
 ```
@@ -68,7 +68,7 @@
 > a port, not a reimplementation.
 
 ```text
-[■■■■■■■■■■■■■■■■■■□□□□□□□□□□□□□□]  sTaTuS: wIp
+[■■■■■■■■■■■■■■■■■■■■■■■■■□□□□□□]  sTaTuS: aLmoSt fiNiSheD
 ```
 
 **→ [check out victoria](https://github.com/ponker/victoria)**
